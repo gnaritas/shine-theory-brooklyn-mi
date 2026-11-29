@@ -30,7 +30,7 @@ CITY_STATE_ZIP = "Brooklyn, MI 49230"
 CITY_LONG = "Brooklyn, Michigan"
 NAP_LINE = f"{NAME} &middot; {STREET}, {CITY_STATE_ZIP}"
 PHONE = "(517) 944-1237"
-PHONE_HREF = "+151****1237"
+PHONE_HREF = "+15179441237"
 EMAIL = "shinetheorymw@outlook.com"
 LAT, LNG = 42.1003069, -84.2477506
 FB = "https://www.facebook.com/profile.php?id=61594339424672"
@@ -194,7 +194,7 @@ home_body = f"""
   <div>
     <p class="eyebrow">Find us</p>
     <h2>{STREET}<br>{CITY_STATE_ZIP}</h2>
-    <p>Right on Main Street in Downtown Brooklyn, {CITY_LONG} — Jackson County, an hour from Lansing and Kalamazoo.</p>
+    <p>Right on Main Street in Downtown Brooklyn, Michigan — Jackson County, an hour from Lansing and Kalamazoo.</p>
     <p class="cta-row"><a class="btn" href="tel:{PHONE_HREF}">Call {PHONE}</a> <a class="btn ghost" href="/contact">Contact &amp; directions</a></p>
   </div>
   <div class="mapcell"><iframe src="{MAPQ}" title="Map: Shine Theory, {STREET}, {CITY_LONG}"></iframe></div>
@@ -277,7 +277,7 @@ def detail(path, h1, title, desc, meta_block, lede, what_h, what_p, extra_blocks
     page(path, title, desc, body, ld_blocks)
 
 detail("/hair-brooklyn-mi",
-    "Hair services in Downtown Brooklyn, {CITY_LONG}".replace("{CITY_LONG}", CITY_LONG),
+    "Hair services in Downtown Brooklyn, Michigan",
     f"Hair Services — {NAME}, {CITY_LONG}",
     "Hair services in Brooklyn, Michigan — one-on-one work with independent stylists from private suites at 317 S. Main Street. Call (517) 944-1237.",
     None,
@@ -289,7 +289,7 @@ detail("/hair-brooklyn-mi",
     service_node("Hair Services", "Hair care", "One-on-one hair work with independent stylists from private suites in Downtown Brooklyn, Michigan.", "/hair-brooklyn-mi"))
 
 detail("/massage-brooklyn-mi",
-    "Massage in Brooklyn, " + CITY_LONG,
+    "Massage in " + CITY_LONG,
     f"Massage — {NAME}, {CITY_LONG}",
     "Massage in Brooklyn, Michigan — independent practitioners working from private suites at a suite-based salon. 317 S. Main St, call (517) 944-1237.",
     None,
@@ -301,7 +301,7 @@ detail("/massage-brooklyn-mi",
     service_node("Massage", "Massage", "Massage provided by independent practitioners from private suites at Shine Theory, Brooklyn, Michigan.", "/massage-brooklyn-mi"))
 
 detail("/skin-nails-brooklyn-mi",
-    "Skin care &amp; nail care in Brooklyn, " + CITY_LONG,
+    "Skin care &amp; nail care in " + CITY_LONG,
     f"Skin &amp; Nail Care — {NAME}, {CITY_LONG}",
     "Skin care and nail care in Brooklyn, Michigan — independent estheticians and nail pros at a suite-based salon. 317 S. Main St, call (517) 944-1237.",
     None,
@@ -329,13 +329,13 @@ contact_body = f"""
 <section class="pagehead"><div class="wrap">
   <p class="eyebrow">Visit &middot; Contact</p>
   <h1>{NAME} is at {STREET}</h1>
-  <p class="lede">Downtown Brooklyn, {CITY_LONG}. The fastest way in is a phone call: <a class="telbig" href="tel:{PHONE_HREF}">{PHONE}</a>. Or send a note below and the salon will reply.</p>
+  <p class="lede">Downtown Brooklyn, Michigan. The fastest way in is a phone call: <a class="telbig" href="tel:{PHONE_HREF}">{PHONE}</a>. Or send a note below and the salon will reply.</p>
 </div></section>
 <section class="visit"><div class="wrap two mapwrap">
   <div>
     <h2>Hours &amp; hall</h2>
     <p><strong>Hours:</strong> this salon is newly open, so call <a href="tel:{PHONE_HREF}">{PHONE}</a> to confirm current opening times before you head over.</p>
-    <p><strong>Address:</strong> <a href="{MAPS_LINK}">{STREET}, {CITY_STATE_ZIP}</a> — Downtown Brooklyn, {CITY_LONG} (Jackson County).</p>
+    <p><strong>Address:</strong> <a href="{MAPS_LINK}">{STREET}, {CITY_STATE_ZIP}</a> — Downtown Brooklyn, Michigan (Jackson County).</p>
     <p><strong>Email:</strong> <a href="mailto:{EMAIL}">{EMAIL}</a></p>
     <p><strong>Facebook:</strong> <a href="{FB}">Shine Theory on Facebook</a></p>
     <p class="mini">Open through December 31 for the Irish Hills Regional Chamber&rsquo;s Small Business Holiday Passport — November 27 through December 31, 2026.</p>

@@ -87,7 +87,7 @@ const server = http.createServer((req, res) => {
         } catch (e) {
           console.log("MAILERR " + SITE + " " + JSON.stringify({ err: String(e), ts: new Date().toISOString() }));
           res.writeHead(502, { "Content-Type": "text/html; charset=utf-8" });
-          return res.end("<!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=robots content='noindex, nofollow'><title>Message — Shine Theory</title><link rel=stylesheet href=/style.css></head><body><main><section class=pagehead><div class=wrap><h1>We couldn&rsquo;t send that</h1><p class=lede>Try again in a moment, or call the salon at <a class=telbig href='tel:+151****1237'>(517) 944-1237</a>.</p></div></section></main></body></html>");
+          return res.end("<!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=robots content='noindex, nofollow'><title>Message — Shine Theory</title><link rel=stylesheet href=/style.css></head><body><main><section class=pagehead><div class=wrap><h1>We couldn&rsquo;t send that</h1><p class=lede>Try again in a moment, or call the salon at <a class=telbig href='tel:+15179441237'>(517) 944-1237</a>.</p></div></section></main></body></html>");
         }
       }
       res.writeHead(303, { Location: "/thanks" });
