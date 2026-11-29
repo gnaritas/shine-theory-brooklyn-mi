@@ -46,9 +46,9 @@ ADDRESS = {
 }
 
 MARK = (
-    '<svg class="mark" width="26" height="26" viewBox="0 0 48 48" aria-hidden="true" fill="none">'
+    '<svg class="mark" width="30" height="30" viewBox="0 0 48 48" aria-hidden="true" fill="none">'
     '<circle cx="24" cy="24" r="7.2" fill="currentColor"/>'
-    '<g stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".72">'
+    '<g stroke="currentColor" stroke-width="2.8" stroke-linecap="round" opacity=".78">'
     '<path d="M24 3.4 v7.2"/><path d="M24 37.4 v7.2"/><path d="M3.4 24 h7.2"/><path d="M37.4 24 h7.2"/>'
     '<path d="M9.5 9.5 l5.1 5.1"/><path d="M33.4 33.4 l5.1 5.1"/><path d="M9.5 38.5 l5.1 -5.1"/><path d="M33.4 14.6 l5.1 -5.1"/>'
     '</g></svg>'
