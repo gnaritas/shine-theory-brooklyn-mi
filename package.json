@@ -1,0 +1,8 @@
+{
+  "name": "shine-theory-brooklyn-mi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shine Theory — suite-based salon, Brooklyn MI. Static host + Brevo form relay.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

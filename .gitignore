@@ -1,0 +1,4 @@
+shots/
+*.envelope.json
+send-envelope.json
+node_modules/

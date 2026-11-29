@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Demo host — excluded from search until the site is delivered to the owner.
+Sitemap: https://shine-theory-brooklyn-mi-demo.up.railway.app/sitemap.xml
