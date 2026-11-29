@@ -69,9 +69,9 @@ h1{font:italic 400 clamp(38px,6.6vw,68px)/1.08 var(--serif);letter-spacing:-.01e
 .suites p{font:400 15.5px/1.65 var(--sans);color:var(--ink2);margin-bottom:12px}
 .mini{font:400 13.5px/1.55 var(--sans);color:var(--ink2);opacity:.85}
 .philo .cta-row{justify-content:flex-start;margin-top:4px}
-/* prose links — palette-colored, phones never split mid-number */
-.lede a,.svcsec p a,.suites p a,.philo p a{color:var(--ink);border-bottom:1px solid var(--gold);text-decoration:none}
-.lede a:hover,.svcsec p a:hover,.suites p a:hover,.philo p a:hover{color:var(--gold)}
+/* prose links — palette-colored, phones never split mid-number (buttons excluded: they ride inside p.cta-row) */
+.lede a,.svcsec p:not(.cta-row) a,.suites p a,.philo p:not(.cta-row) a{color:var(--ink);border-bottom:1px solid var(--gold);text-decoration:none}
+.lede a:hover,.svcsec p:not(.cta-row) a:hover,.suites p a:hover,.philo p:not(.cta-row) a:hover{color:var(--gold)}
 a[href^="tel:"]:not(.btn):not(.call){white-space:nowrap}
 
 /* visit + map */
