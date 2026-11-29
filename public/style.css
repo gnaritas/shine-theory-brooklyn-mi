@@ -110,7 +110,7 @@ a[href^="tel:"]:not(.btn):not(.call){white-space:nowrap}
 .cform .btn{border:0;cursor:pointer;font:700 15px/1 var(--sans)}
 
 /* footer */
-.site:last-of-type,footer.site{background:var(--ink);color:#e9ded2;padding:44px 0 48px}
+footer.site{background:var(--ink);color:#e9ded2;padding:44px 0 48px}
 footer.site .wrap{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .footline{font:400 14px/1.75 var(--sans);margin:0;color:inherit}
 footer.site a{color:var(--gold2);text-decoration:none}
