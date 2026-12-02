@@ -20,6 +20,7 @@ const MAIL_TO = process.env.MAIL_TO || MAIL_ALIAS;
 const MAIL_TO_NAME = process.env.MAIL_TO_NAME || "Websites Desk";
 
 const server = http.createServer((req, res) => {
+  res.setHeader('x-robots-tag', 'noindex, nofollow');
   const urlPath = (req.url || "/").split("?")[0];
   const sp = new URLSearchParams((req.url || "").split("?")[1] || "");
 
